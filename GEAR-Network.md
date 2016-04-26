@@ -11,9 +11,16 @@ This documentation serves as a guide on how to use our program to construct netw
 
 ### Execution
 * Short Version
-
-	git clone git://github.com/dasmith/stanford-corenlp-python.git
-	cd stanford-corenlp-python
-	python run.py matrix
-	
+1. Generate Matrix
+```
+    git clone git://github.com/dasmith/stanford-corenlp-python.git
+    cd stanford-corenlp-python
+    python run.py matrix
+```
+2. Clustering by Gephi
+3. Generate input for webpage
+(Navigate to GEAR_Network/)
+```
+    python run.py webpage
+```
 * Complete Version
