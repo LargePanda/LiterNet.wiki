@@ -24,3 +24,4 @@ This documentation serves as a guide on how to use our program to construct netw
     python run.py webpage
 ```
 * Complete Version
+[ipython notebook instructions](https://github.com/LargePanda/GEAR_Network/blob/master/GEAR_NETWORK.ipynb)    
